@@ -1,8 +1,9 @@
-# Dados brutos (baixados do Kaggle - não versionar)
-data/raw/*
-!data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
+# Dados raw - CSVs descompactados versionados
+# (ZIP original é redundante e fica fora)
+data/raw/*.zip
+
+# Dados processados são versionados (parquets e CSVs de KPIs)
+# para permitir execução dos notebooks 02-05 sem reprocessar tudo
 
 # Python
 __pycache__/
@@ -24,6 +25,5 @@ Thumbs.db
 .idea/
 
 # Credenciais
-*.json
-!*.ipynb
 .env
+kaggle.json

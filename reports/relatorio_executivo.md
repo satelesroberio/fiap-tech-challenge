@@ -7,6 +7,10 @@ date: POSTECH Tech Challenge Fase 1
 
 # Sumário Executivo
 
+**Repositório do projeto:** <https://github.com/satelesroberio/fiap-tech-challenge>
+
+**Apresentação executiva:** [docs/apresentacao_executiva.pptx](https://github.com/satelesroberio/fiap-tech-challenge/blob/main/docs/apresentacao_executiva.pptx)
+
 A Olist é um marketplace brasileiro que conecta sellers de pequeno e médio porte
 a múltiplas frentes de venda online. Este relatório analisa cerca de 100 mil pedidos
 realizados entre setembro de 2016 e outubro de 2018, com o objetivo de oferecer a

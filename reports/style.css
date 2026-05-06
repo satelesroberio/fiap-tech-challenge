@@ -1,0 +1,165 @@
+@page {
+  size: A4;
+  margin: 2.2cm 2cm 2cm 2cm;
+  @bottom-right {
+    content: counter(page) " / " counter(pages);
+    font-size: 9pt;
+    color: #777;
+  }
+  @bottom-left {
+    content: "Relatório Executivo Olist - POSTECH Tech Challenge Fase 1";
+    font-size: 9pt;
+    color: #777;
+  }
+}
+
+@page :first {
+  @bottom-left { content: ""; }
+  @bottom-right { content: ""; }
+}
+
+html, body {
+  font-family: "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+  font-size: 11pt;
+  line-height: 1.5;
+  color: #1c2330;
+}
+
+h1 {
+  font-size: 22pt;
+  color: #0e2a47;
+  border-bottom: 3px solid #1f77b4;
+  padding-bottom: 0.3em;
+  margin-top: 1.5em;
+  page-break-before: always;
+  page-break-after: avoid;
+}
+
+h1:first-of-type, header h1 {
+  page-break-before: auto;
+}
+
+h2 {
+  font-size: 15pt;
+  color: #0e2a47;
+  margin-top: 1.4em;
+  border-left: 4px solid #1f77b4;
+  padding-left: 0.5em;
+  page-break-after: avoid;
+}
+
+h3 {
+  font-size: 12.5pt;
+  color: #1f77b4;
+  margin-top: 1em;
+  page-break-after: avoid;
+}
+
+p { text-align: justify; margin: 0.5em 0; }
+img { max-width: 100%; height: auto; display: block; margin: 1em auto; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+  font-size: 10pt;
+}
+th {
+  background: #0e2a47;
+  color: white;
+  padding: 0.5em 0.7em;
+  text-align: left;
+  border: none;
+}
+td {
+  padding: 0.45em 0.7em;
+  border-bottom: 1px solid #dee2e6;
+}
+tr:nth-child(even) td { background: #f5f7fa; }
+
+a { color: #1f77b4; text-decoration: none; }
+
+header {
+  text-align: center;
+  padding: 4cm 0 3cm 0;
+  page-break-after: always;
+}
+header h1.title {
+  font-size: 32pt;
+  border: none;
+  color: #0e2a47;
+  margin-bottom: 0.2em;
+  padding-bottom: 0;
+}
+header p.subtitle {
+  font-size: 16pt;
+  color: #1f77b4;
+  font-weight: normal;
+}
+header p.author, header p.date {
+  font-size: 12pt;
+  color: #555;
+  margin: 0.3em 0;
+}
+
+#TOC, nav#TOC {
+  page-break-before: always;
+  page-break-after: always;
+}
+#TOC > h1, nav#TOC > h1 {
+  page-break-before: auto;
+  border-bottom: 3px solid #1f77b4;
+  font-size: 22pt;
+  color: #0e2a47;
+}
+#TOC ul, nav#TOC ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+#TOC ul ul, nav#TOC ul ul {
+  padding-left: 1.5em;
+  font-size: 95%;
+}
+#TOC ul ul ul, nav#TOC ul ul ul {
+  padding-left: 1.5em;
+  font-size: 92%;
+  color: #555;
+}
+#TOC li, nav#TOC li {
+  margin: 0.45em 0;
+  page-break-inside: avoid;
+}
+#TOC li > a, nav#TOC li > a {
+  text-decoration: none;
+  color: #1c2330;
+  display: inline-block;
+  width: 100%;
+}
+#TOC li, nav#TOC li {
+  display: flex;
+  align-items: baseline;
+}
+#TOC li > a, nav#TOC li > a {
+  flex: 1;
+  display: inline-flex;
+  align-items: baseline;
+}
+#TOC li > a > span.toc-section-number, nav#TOC li > a > span.toc-section-number {
+  margin-right: 0.5em;
+  min-width: 1.4em;
+}
+#TOC li > a::after, nav#TOC li > a::after {
+  content: target-counter(attr(href), page);
+  color: #999;
+  font-size: 90%;
+  margin-left: auto;
+  padding-left: 1em;
+  border-bottom: 1px dotted #bbb;
+  flex: 1 0 auto;
+  text-align: right;
+}
+#TOC > ul > li > a, nav#TOC > ul > li > a {
+  font-weight: bold;
+  color: #0e2a47;
+}

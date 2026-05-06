@@ -28,8 +28,8 @@ A síntese de Recomendações consolida insights das três trilhas.
 ```
 postech-tech-challenge-fase1/
 ├── data/
-│   ├── raw/                CSVs originais do Kaggle (não versionados)
-│   └── processed/          Datasets derivados e KPIs
+│   ├── raw/                ZIP do Kaggle versionado e CSVs descompactados
+│   └── processed/          Datasets derivados (parquets) e CSVs de KPIs
 ├── notebooks/
 │   ├── 01_eda_qualidade.ipynb
 │   ├── 02_crescimento_receita.ipynb
@@ -66,13 +66,11 @@ cd fiap-tech-challenge
 python3.11 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-
-bash scripts/download_data.sh
 ```
 
-Alternativa sem Kaggle CLI: baixar o ZIP manualmente em
-https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce e descompactar
-em data/raw/.
+Os 9 CSVs do dataset Olist já estão versionados em data/raw/, prontos
+para uso. Como alternativa, é possível regerar do Kaggle com
+bash scripts/download_data.sh, que requer ~/.kaggle/kaggle.json configurado.
 
 ### Execução
 
@@ -86,8 +84,9 @@ reports/figures/ e os datasets derivados em data/processed/.
 ## Entregáveis
 
 * Repositório GitHub com todo o código e notebooks executados.
-* Relatório executivo em PDF em reports/relatorio_executivo.pdf.
-* Vídeo executivo de até 5 minutos (link na seção abaixo após gravação).
+* Relatório executivo em PDF [reports/relatorio_executivo.pdf](reports/relatorio_executivo.pdf).
+* Apresentação executiva [docs/apresentacao_executiva.pptx](docs/apresentacao_executiva.pptx).
+* Vídeo executivo de até 5 minutos. Upload realizado na plataforma FIAP.
 
 ## Critérios atendidos
 
