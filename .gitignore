@@ -27,3 +27,6 @@ Thumbs.db
 # Credenciais
 .env
 kaggle.json
+
+# Roteiro do video - artefato local nao versionado
+roteiro_video.md
